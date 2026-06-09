@@ -1,0 +1,17 @@
+{
+  "name": "earthquake-apk",
+  "version": "1.0.0",
+  "description": "Earthquake monitoring app – core logic and unit tests",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/ __tests__/"
+  },
+  "keywords": ["earthquake", "usgs", "monitoring", "react-native"],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  }
+}
